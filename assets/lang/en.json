@@ -1,0 +1,22 @@
+{
+  "onb_text1": "Discover skincare products made for your beauty",
+  "onb_text2": "Take care of your skin and let it glow everyday",
+  "onb_text3": "Get discounts and the best products just for you",
+  "onb_skip": "Skip",
+  "onb_next": "Next",
+  "onb_get_started": "Get Started",
+  "splash_app_name": "Shopping App",
+
+  "home_search_products": "Search products...",
+  "home_categories": "Categories",
+  "home_popular_products": "Popular Products",
+  "home_error": "Something went wrong",
+  "category_facecare": "Face Care",
+  "category_bodycare": "Body Care",
+  "category_nailcare": "Nail Care",
+  "category_handcare": "Hand Care",
+  "wishlist": "My Wishlist",
+  "cart": "My Cart",
+  "cart_empty": "Your cart is empty 🛒",
+  "no_fav": "No Favorites Yet💔"
+}
